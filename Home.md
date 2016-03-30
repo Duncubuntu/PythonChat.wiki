@@ -1,4 +1,1 @@
-**TODO**
-* SOME STUFF
-* SOME MORE STUFF
-* BETTER TODO LIST
+This should eventually contain some stuff we need to do as well as what we want to do?
